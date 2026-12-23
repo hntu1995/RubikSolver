@@ -1,0 +1,24 @@
+[package]
+name = "rubik-solver"
+version = "0.1.0"
+edition = "2021"
+description = "Interactive 3D Rubik's Cube step-by-step solver in pure Rust"
+
+[lib]
+name = "rubik_solver"
+path = "src/lib.rs"
+
+[[bin]]
+name = "rubik-solver"
+path = "src/main.rs"
+
+[dependencies]
+eframe = "0.31"
+egui = "0.31"
+rand = "0.8"
+
+[target.'cfg(windows)'.dependencies]
+nokhwa = { version = "0.10", features = ["input-msmf"] }
+
+[target.'cfg(not(windows))'.dependencies]
+nokhwa = { version = "0.10", features = ["input-native"] }

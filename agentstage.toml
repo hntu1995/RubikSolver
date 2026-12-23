@@ -1,0 +1,26 @@
+claude_paths = ['C:\Users\Tu\.claude\projects']
+hermes_paths = [
+    'C:\Users\Tu\AppData\Local\hermes',
+    'C:\Users\Tu\.hermes',
+]
+antigravity_paths = ['C:\Users\Tu\.gemini\antigravity\brain']
+cursor_paths = [
+    'C:\Users\Tu\AppData\Roaming\Cursor\User\workspaceStorage',
+    'C:\Users\Tu\.cursor',
+]
+opencode_paths = [
+    'C:\Users\Tu\AppData\Local\opencode',
+    'C:\Users\Tu\.local\share\opencode',
+    'C:\Users\Tu\.opencode',
+]
+idle_timeout_secs = 300
+
+[ui]
+hide_idle = false
+show_inspector = false
+show_bottom_feed = true
+sound_alerts = true
+sound_in_demo = false
+ui_scale = 1.0
+session_sort = "priority"
+default_view = "overview"
